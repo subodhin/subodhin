@@ -37,3 +37,23 @@
 <a href="https://github.com/subodhin/ai-work-coach">
 <img src="https://img.shields.io/badge/⌘_Source_Code-333333?style=flat-square&logo=github" />
 </a>
+
+<br/><br/>
+
+<h3>🏙️ Streetwise</h3>
+
+<p>AI-powered civic issue reporting and triage platform for Colombo. Enables citizens to report local issues, uses AI to classify and prioritize reports, and supports staff review, human-in-the-loop approval workflows and interactive issue mapping.</p>
+
+<p>
+<code>TypeScript</code> <code>Hono</code> <code>Cloudflare Workers</code> <code>Workers AI</code> <code>Cloudflare D1</code> <code>React</code> <code>MapLibre</code> <code>AI Triage</code>
+</p>
+
+<a href="https://streetwise-frontend.pages.dev">
+<img src="https://img.shields.io/badge/◉_Live_App-2E8B57?style=flat-square" />
+</a>
+<a href="https://streetwise.streetwise-city.workers.dev/api/health">
+<img src="https://img.shields.io/badge/⚡_API-4169E1?style=flat-square" />
+</a>
+<a href="https://github.com/subodhin/streetwise">
+<img src="https://img.shields.io/badge/⌘_Source_Code-333333?style=flat-square&logo=github" />
+</a>
