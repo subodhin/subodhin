@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:172554,100:2563EB&height=90&section=header&text=Featured%20Projects&fontSize=28&fontColor=FFFFFF&animation=fadeIn&fontAlignY=55" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:2563EB,100:06B6D4&height=120&section=header&text=Featured%20Projects&fontSize=30&fontColor=FFFFFF&animation=twinkling&fontAlignY=40" width="100%" />
 </div>
 
 ### AI Job Assistant
