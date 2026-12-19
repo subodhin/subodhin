@@ -147,19 +147,25 @@ AI-powered civic reporting platform for Colombo, supporting automated issue clas
 Experience includes enterprise application development, workflow automation, aviation messaging, backend services, system integration, and full-stack engineering.
 
 ---
-
 <br/>
-<div align ="center">
-<a href="https://github.com/subodhin">   <img src="https://img.shields.io/badge/GitHub-subodhin-18181B?style=for-the-badge&logo=github&logoColor=white" /> </a>
+
+<div align="center">
+
+<a href="https://github.com/subodhin">
+  <img src="https://img.shields.io/badge/GitHub-subodhin-18181B?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 <br/><br/>
 
 <i>Software Engineer since 2018 · Building practical software and engineering intelligent systems.</i>
 
+<br/><br/>
+
+**Open to meaningful connections and opportunities**  
+AI & Software Engineering · Technical Collaborations · Research & Fellowships · Conferences & Community Initiatives
+
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,50:065F46,100:10B981&height=85&section=footer" width="100%" />
-<div/>
-
 
 </div>
