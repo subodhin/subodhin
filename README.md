@@ -1,24 +1,14 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,50:065F46,100:10B981&height=145&section=header&text=Subodhi%20Nanayakkara&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20Applied%20AI&descSize=16&descAlignY=60" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,50:065F46,100:10B981&height=145&section=header&text=Applied%20AI%20Engineering&fontSize=32&fontColor=FFFFFF" width="100%" />
 </div>
 
-<br/>
+
 
 <div align="center">
-  <img src="https://img.shields.io/badge/EXPERIENCE-Since%202018-10B981?style=for-the-badge&labelColor=18181B" />
-  <img src="https://img.shields.io/badge/SPECIALIZATION-APPLIED%20AI-34D399?style=for-the-badge&labelColor=064E3B" />
-  <img src="https://img.shields.io/badge/ENGINEERING-FULL--STACK-A3A3A3?style=for-the-badge&labelColor=27272A" />
+  <img src="https://img.shields.io/badge/APPLIED_AI-34D399?style=for-the-badge&labelColor=064E3B" />
+  <img src="https://img.shields.io/badge/FULL_STACK-A3A3A3?style=for-the-badge&labelColor=27272A" />
 </div>
 
-<br/>
-
-<div align="center">
-  <p>
-    Full-Stack Software Engineer with industry experience since 2018 across <b>telecom, healthcare, aviation, and enterprise systems.</b>
-  </p>
-</div>
-
----
 
 ## Featured Projects
 
@@ -26,14 +16,15 @@
 
 **Agentic AI · RAG · Semantic Search · MCP**
 
-AI-powered career platform combining multi-agent workflows, semantic job search, CV intelligence, and conversational assistance.
+AI-powered career intelligence platform combining agentic workflows, semantic job search, CV intelligence, and conversational assistance.
 
 **Engineering Highlights**
+
 - Agentic workflows for intent detection, query planning, and tool routing.
 - RAG pipelines for document intelligence and grounded question answering.
-- CV ingestion, document chunking, and embedding generation.
+- CV ingestion, document processing, chunking, and embedding generation.
 - Semantic retrieval using Qdrant.
-- MCP-based tool integration and job-search workflows.
+- MCP-based tool integration and structured job-search workflows.
 - FastAPI backend and Next.js frontend.
 
 `Python` `FastAPI` `LangGraph` `LangChain` `RAG` `MCP` `Qdrant` `Gemini` `Next.js` `TypeScript`
@@ -61,6 +52,7 @@ AI-powered career platform combining multi-agent workflows, semantic job search,
 AI-powered platform for assessing practical AI capabilities through workplace challenges and personalized learning recommendations.
 
 **Engineering Highlights**
+
 - LLM integration using Google Gemini.
 - AI-powered assessment and recommendation workflows.
 - FastAPI backend and PostgreSQL data persistence.
@@ -92,12 +84,13 @@ AI-powered platform for assessing practical AI capabilities through workplace ch
 AI-powered civic reporting platform for Colombo, supporting automated issue classification, prioritization, human-in-the-loop review, and interactive mapping.
 
 **Engineering Highlights**
+
 - AI-assisted civic issue classification.
 - Automated issue prioritization workflows.
 - Human-in-the-loop review.
 - API development using Hono.
 - Cloudflare Workers and D1 integration.
-- Interactive mapping using MapLibre.
+- Interactive geospatial mapping using MapLibre.
 
 `TypeScript` `Hono` `Cloudflare Workers` `Workers AI` `Cloudflare D1` `React` `MapLibre`
 
@@ -124,10 +117,10 @@ AI-powered civic reporting platform for Colombo, supporting automated issue clas
 | AI Engineering | LLM Applications, RAG Pipelines, Semantic Retrieval, Embeddings |
 | Agentic AI | LangGraph Workflows, Intent Detection, Tool Routing, MCP Integration |
 | Backend Engineering | REST API Development, FastAPI, Spring Boot, Microservices |
-| System Architecture | Full-System Design, Microservices Architecture, Distributed Systems |
+| System Architecture | System Design, Microservices Architecture, Distributed Systems |
 | Data & Retrieval | Document Processing, Chunking, Embedding Generation, Vector Search |
 | Application Engineering | Full-Stack Development, Authentication, RBAC, API Integration |
-| Deployment | Docker, Cloud Hosting, Application Deployment, Service Integration |
+| Deployment & Infrastructure | Docker, Cloud Hosting, Application Deployment, Service Integration |
 
 ## Technical Expertise
 
@@ -145,7 +138,7 @@ AI-powered civic reporting platform for Colombo, supporting automated issue clas
 
 ## Architecture & Engineering Experience
 
-`Full-System Design` · `System Architecture` · `Microservices Architecture` · `Distributed Systems` · `Event-Driven Architecture` · `API Design` · `System Integration` · `Enterprise Workflow Automation` · `Authentication & Authorization (RBAC)` · `Cloud Deployment` · `Agile Engineering`
+`System Design` · `System Architecture` · `Microservices Architecture` · `Distributed Systems` · `Event-Driven Architecture` · `API Design` · `System Integration` · `Enterprise Workflow Automation` · `Authentication & Authorization (RBAC)` · `Cloud Deployment` · `Agile Engineering`
 
 ## Industry Experience
 
@@ -155,20 +148,18 @@ Experience includes enterprise application development, workflow automation, avi
 
 ---
 
-<div align="center">
-
-**Open to global opportunities across:** AI Engineering · Applied AI · AI Software Engineering · Forward Deployed Engineering (FDE) · Full-Stack Software Engineering
-
 <br/>
-
-<a href="https://github.com/subodhin">
-  <img src="https://img.shields.io/badge/GitHub-subodhin-18181B?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<div align ="center">
+<a href="https://github.com/subodhin">   <img src="https://img.shields.io/badge/GitHub-subodhin-18181B?style=for-the-badge&logo=github&logoColor=white" /> </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,50:065F46,100:10B981&height=85&section=footer" width="100%" />
+<i>Software Engineer since 2018 · Building practical software and engineering intelligent systems.</i>
 
-<i>Building practical software. Engineering intelligent systems.</i>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,50:065F46,100:10B981&height=85&section=footer" width="100%" />
+<div/>
+
 
 </div>
