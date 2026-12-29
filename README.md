@@ -146,6 +146,14 @@ AI-powered civic reporting platform for Colombo, supporting automated issue clas
 
 Experience includes enterprise application development, workflow automation, aviation messaging, backend services, system integration, and full-stack engineering.
 
+
+**RAG Engineering Knowledge** · *Agensi.io*
+
+Published AI-agent skill on RAG engineering fundamentals.
+
+| Publication | Description | Link |
+|---|---|---|
+| **RAG Engineering Knowledge** · Agensi.io | AI-agent skill on RAG fundamentals | [View](https://www.agensi.io/skills/rag-engineering-knowledge) |
 ---
 <br/>
 
