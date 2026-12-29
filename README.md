@@ -171,6 +171,9 @@ Published AI-agent skill on RAG engineering fundamentals.
 
 **Open to meaningful connections and opportunities**  
 AI & Software Engineering · Technical Collaborations · Research & Fellowships · Conferences & Community Initiatives
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=subodhin&label=vs&color=808080&style=flat" alt="Profile Views" />
+</p>
 
 <br/>
 
