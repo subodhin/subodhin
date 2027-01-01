@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08060D,50:1B1028,100:3B1764&height=145&section=header&text=Applied%20AI%20Engineering&fontSize=32&fontColor=FFFFFF" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050408,50:0D0715,100:1B0B32&height=145&section=header&text=Applied%20AI%20Engineering&fontSize=32&fontColor=FFFFFF" width="100%" />
 </div>
 
 <div align="center">
@@ -174,6 +174,6 @@ AI & Software Engineering · Technical Collaborations · Research & Fellowships 
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08060D,50:1B1028,100:3B1764&height=85&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050408,50:0D0715,100:1B0B32&height=85&section=footer" width="100%" />
 
 </div>
