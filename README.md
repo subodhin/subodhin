@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17151D,50:302A3A,100:51465B&height=135&section=header&text=Applied%20AI%20Engineering&fontSize=32&fontColor=FFFFFF" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10251B,50:1D3B2A,100:315B3F&height=135&section=header&text=Applied%20AI%20Engineering&fontSize=32&fontColor=FFFFFF" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/APPLIED_AI-302A3A?style=for-the-badge&labelColor=17151D" />
-  <img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING-51465B?style=for-the-badge&labelColor=17151D" />
+  <img src="https://img.shields.io/badge/APPLIED_AI-1D3B2A?style=for-the-badge&labelColor=10251B" />
+  <img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING-315B3F?style=for-the-badge&labelColor=10251B" />
 </div>
 
 <h3 align="center">Software Engineer | Applied AI & Intelligent Systems</h3>
@@ -90,7 +90,7 @@ A published skill covering practical Retrieval-Augmented Generation engineering 
 <div align="center">
 
 <a href="https://github.com/subodhin">
-  <img src="https://img.shields.io/badge/GitHub-subodhin-302A3A?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-subodhin-1D3B2A?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -102,11 +102,11 @@ A published skill covering practical Retrieval-Augmented Generation engineering 
 **Open to AI Engineering and Software Engineering opportunities**
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=subodhin&label=vs&color=51465B&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=subodhin&label=vs&color=315B3F&style=flat" alt="Profile Views" />
 </p>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17151D,50:302A3A,100:51465B&height=85&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10251B,50:1D3B2A,100:315B3F&height=85&section=footer" width="100%" />
 
 </div>
