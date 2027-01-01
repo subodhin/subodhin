@@ -1,179 +1,112 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050408,50:0D0715,100:1B0B32&height=145&section=header&text=Applied%20AI%20Engineering&fontSize=32&fontColor=FFFFFF" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17151D,50:302A3A,100:51465B&height=135&section=header&text=Applied%20AI%20Engineering&fontSize=32&fontColor=FFFFFF" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/APPLIED_AI-24152F?style=for-the-badge&labelColor=08060D" />
-  <img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING-30203D?style=for-the-badge&labelColor=08060D" />
+  <img src="https://img.shields.io/badge/APPLIED_AI-302A3A?style=for-the-badge&labelColor=17151D" />
+  <img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING-51465B?style=for-the-badge&labelColor=17151D" />
 </div>
 
 <h3 align="center">Software Engineer | Applied AI & Intelligent Systems</h3>
 
 <p align="center">
-  Engineering experience since 2018 · Building intelligent applications and reliable software systems.
+  Software engineering experience since 2018 · Building useful AI-powered applications and reliable software.
 </p>
 
 ---
 
 ## Featured Projects
 
-### 01 · AI Job Assistant
+### AI Job Assistant
+**Agentic AI · RAG · Job & Document Intelligence**
 
-**Agentic AI · RAG · Retrieval Systems**
+An AI-powered platform combining job discovery, CV intelligence and conversational assistance.
 
-An AI-powered career intelligence platform integrating job discovery, document intelligence and conversational assistance.
+- Built agentic workflows for intent detection, query planning and tool orchestration.
+- Implemented document ingestion, embeddings, Qdrant retrieval and RAG workflows.
+- Integrated MCP tools and external job APIs.
 
-- Agentic workflows for intent detection, query planning and tool orchestration.
-- RAG pipelines for CV intelligence and grounded question answering.
-- Document ingestion, chunking and embedding generation.
-- Semantic retrieval using Qdrant.
-- MCP-based tool integration and structured workflows.
-- End-to-end application development and deployment.
+`Python` `FastAPI` `LangGraph` `LangChain` `Qdrant` `MCP` `Gemini` `Next.js` `TypeScript`
 
-`Python` `FastAPI` `LangGraph` `LangChain` `RAG` `MCP` `Qdrant` `Gemini` `Next.js` `TypeScript`
+[Live App](https://ai-job-assistant-ui.vercel.app/) · [API](https://ai-job-assistant-api-0u33.onrender.com/docs) · [Source](https://github.com/subodhin/rag-job-intelligence-system)
 
-<div>
-  <a href="https://ai-job-assistant-ui.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_App-2A1B35?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://ai-job-assistant-api-0u33.onrender.com/docs">
-    <img src="https://img.shields.io/badge/API_Docs-24172E?style=for-the-badge&logo=fastapi&logoColor=white" />
-  </a>
-  <a href="https://github.com/subodhin/rag-job-intelligence-system">
-    <img src="https://img.shields.io/badge/Source_Code-17111F?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
-
-<br/>
-
----
-
-### 02 · AI Work Coach
-
+### AI Work Coach
 **Applied AI · LLM Integration · Workforce Intelligence**
 
-An AI-powered platform designed to assess practical AI capabilities through workplace challenges and personalized recommendations.
+An AI-powered platform for assessing practical AI capabilities through workplace challenges and recommendations.
 
-- LLM-powered assessment and recommendation workflows.
-- Backend API development and PostgreSQL integration.
-- Full-stack application development using Next.js and TypeScript.
-- Application deployment, analytics and tracking integration.
+- Developed LLM-powered assessment and recommendation workflows.
+- Built backend APIs and a full-stack application with PostgreSQL and Next.js.
 
-`Python` `FastAPI` `Google Gemini` `PostgreSQL` `Next.js` `TypeScript` `GTM` `GA4`
+`Python` `FastAPI` `Gemini` `PostgreSQL` `Next.js` `TypeScript`
 
-<div>
-  <a href="https://ai-work-coach.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_App-2A1B35?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://ai-work-coach.onrender.com/docs">
-    <img src="https://img.shields.io/badge/API_Docs-24172E?style=for-the-badge&logo=fastapi&logoColor=white" />
-  </a>
-  <a href="https://github.com/subodhin/ai-work-coach">
-    <img src="https://img.shields.io/badge/Source_Code-17111F?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
+[Live App](https://ai-work-coach.vercel.app/) · [API](https://ai-work-coach.onrender.com/docs) · [Source](https://github.com/subodhin/ai-work-coach)
 
-<br/>
-
----
-
-### 03 · Streetwise
-
+### Streetwise
 **Civic Tech · AI Triage · Geospatial Systems**
 
-An AI-assisted civic reporting platform for Colombo, combining automated issue classification, prioritization and geospatial visualization.
+An AI-assisted civic reporting platform combining issue triage with location-based visualization.
 
-- AI-assisted civic issue classification and prioritization.
-- Human-in-the-loop review workflows.
-- API development using Hono.
-- Cloudflare Workers and D1 integration.
-- Interactive geospatial mapping using MapLibre.
+- Developed issue classification and prioritization workflows.
+- Built APIs and geospatial interfaces using Cloudflare Workers, D1 and MapLibre.
 
-`TypeScript` `Hono` `Cloudflare Workers` `Workers AI` `Cloudflare D1` `React` `MapLibre`
+`TypeScript` `Hono` `Workers AI` `Cloudflare D1` `React` `MapLibre`
 
-<div>
-  <a href="https://streetwise-frontend.pages.dev">
-    <img src="https://img.shields.io/badge/Live_App-2A1B35?style=for-the-badge&logo=cloudflarepages&logoColor=white" />
-  </a>
-  <a href="https://streetwise.streetwise-city.workers.dev/api/health">
-    <img src="https://img.shields.io/badge/API-24172E?style=for-the-badge&logo=cloudflareworkers&logoColor=white" />
-  </a>
-  <a href="https://github.com/subodhin/streetwise">
-    <img src="https://img.shields.io/badge/Source_Code-17111F?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
-
-<br/>
+[Live App](https://streetwise-frontend.pages.dev) · [API Health](https://streetwise.streetwise-city.workers.dev/api/health) · [Source](https://github.com/subodhin/streetwise)
 
 ---
 
-## Engineering Expertise
+## Technical Skills
 
-| Area | Technologies & Capabilities |
+| Focus | Technologies |
 |---|---|
-| Applied AI | LLM Applications, RAG, Agentic AI, Semantic Retrieval |
-| AI Frameworks | LangChain, LangGraph, MCP, Gemini, Groq, Ollama |
-| Retrieval Systems | Qdrant, FAISS, Embeddings, Hybrid Search |
-| Backend Engineering | Python, FastAPI, Java, Spring Boot, Node.js |
-| Frontend Engineering | React, Next.js, TypeScript, AngularJS |
-| Architecture | Microservices, Distributed Systems, Event-Driven Architecture |
-| Data Engineering | PostgreSQL, MySQL, Oracle, CouchDB, Kafka |
-| Cloud & DevOps | AWS, Docker, Jenkins, Cloudflare, Git |
-| Enterprise Platforms | ServiceNow ITSM / ITOM |
+| Applied AI | LLM Applications, RAG, Agentic Workflows, Semantic & Hybrid Search |
+| AI Tooling | LangChain, LangGraph, MCP, Gemini, Groq, Ollama |
+| Backend | Python, FastAPI, Java, Spring Boot, Node.js |
+| Frontend | React, Next.js, TypeScript, AngularJS |
+| Data & Messaging | PostgreSQL, MySQL, Oracle, Qdrant, FAISS, Kafka |
+| Architecture & Cloud | Microservices, Distributed Systems, AWS, Docker, Cloudflare |
+| Enterprise | ServiceNow ITSM / ITOM, System Integration |
 
-## Engineering Foundations
+## Engineering Experience
 
-System Design · API Design · System Integration · Authentication & Authorization · RBAC · Workflow Automation · Application Development · Deployment · Distributed Systems
+**Software engineering experience since 2018**
 
-## Professional Experience
+Worked across **telecom, healthcare, aviation and enterprise software**, contributing to:
 
-**Software Engineering | 2018 – Present**
+- Full-stack and backend application development.
+- APIs, microservices and system integrations.
+- Distributed and event-driven systems.
+- Enterprise workflows and business-critical applications.
 
-Experience developing and integrating enterprise applications across:
+## Publication
 
-`Telecom` · `Healthcare` · `Aviation` · `Enterprise Software`
+**RAG Engineering Knowledge** — [Agensi.io](https://www.agensi.io/skills/rag-engineering-knowledge)
 
-Professional engineering exposure includes:
-
-- Enterprise application development and backend services.
-- Full-stack application engineering.
-- Microservices and distributed system integration.
-- Event-driven architecture and messaging.
-- Enterprise workflow automation.
-- Cross-system integration and business-critical application development.
-
-## Technical Publication
-
-**RAG Engineering Knowledge** · Agensi.io
-
-Published an AI-agent skill covering Retrieval-Augmented Generation engineering fundamentals.
-
-[View Publication](https://www.agensi.io/skills/rag-engineering-knowledge)
+A published skill covering practical Retrieval-Augmented Generation engineering concepts.
 
 ---
 
 <div align="center">
 
 <a href="https://github.com/subodhin">
-  <img src="https://img.shields.io/badge/GitHub-subodhin-17111F?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-subodhin-302A3A?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<i>Software Engineer since 2018 · Building practical software and engineering intelligent systems.</i>
+<i>Software Engineer since 2018 · Building practical software and intelligent systems.</i>
 
 <br/><br/>
 
-**Open to meaningful connections and opportunities**
-
-AI & Software Engineering · Technical Collaborations · Research & Fellowships · Conferences & Community Initiatives
+**Open to AI Engineering and Software Engineering opportunities**
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=subodhin&label=vs&color=493452&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=subodhin&label=vs&color=51465B&style=flat" alt="Profile Views" />
 </p>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050408,50:0D0715,100:1B0B32&height=85&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17151D,50:302A3A,100:51465B&height=85&section=footer" width="100%" />
 
 </div>
