@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:60A5FA&height=145&section=header&text=Applied%20AI%20Engineering&fontSize=32&fontColor=FFFFFF" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08060D,50:1B1028,100:3B1764&height=145&section=header&text=Applied%20AI%20Engineering&fontSize=32&fontColor=FFFFFF" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/APPLIED_AI-60A5FA?style=for-the-badge&labelColor=1E3A8A" />
-  <img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING-BFDBFE?style=for-the-badge&labelColor=1E3A8A" />
+  <img src="https://img.shields.io/badge/APPLIED_AI-24152F?style=for-the-badge&labelColor=08060D" />
+  <img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING-30203D?style=for-the-badge&labelColor=08060D" />
 </div>
 
 <h3 align="center">Software Engineer | Applied AI & Intelligent Systems</h3>
@@ -34,13 +34,13 @@ An AI-powered career intelligence platform integrating job discovery, document i
 
 <div>
   <a href="https://ai-job-assistant-ui.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_App-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/Live_App-2A1B35?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://ai-job-assistant-api-0u33.onrender.com/docs">
-    <img src="https://img.shields.io/badge/API_Docs-1D4ED8?style=for-the-badge&logo=fastapi&logoColor=white" />
+    <img src="https://img.shields.io/badge/API_Docs-24172E?style=for-the-badge&logo=fastapi&logoColor=white" />
   </a>
   <a href="https://github.com/subodhin/rag-job-intelligence-system">
-    <img src="https://img.shields.io/badge/Source_Code-1E3A8A?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Source_Code-17111F?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </div>
 
@@ -63,13 +63,13 @@ An AI-powered platform designed to assess practical AI capabilities through work
 
 <div>
   <a href="https://ai-work-coach.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_App-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/Live_App-2A1B35?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://ai-work-coach.onrender.com/docs">
-    <img src="https://img.shields.io/badge/API_Docs-1D4ED8?style=for-the-badge&logo=fastapi&logoColor=white" />
+    <img src="https://img.shields.io/badge/API_Docs-24172E?style=for-the-badge&logo=fastapi&logoColor=white" />
   </a>
   <a href="https://github.com/subodhin/ai-work-coach">
-    <img src="https://img.shields.io/badge/Source_Code-1E3A8A?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Source_Code-17111F?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </div>
 
@@ -93,13 +93,13 @@ An AI-assisted civic reporting platform for Colombo, combining automated issue c
 
 <div>
   <a href="https://streetwise-frontend.pages.dev">
-    <img src="https://img.shields.io/badge/Live_App-2563EB?style=for-the-badge&logo=cloudflarepages&logoColor=white" />
+    <img src="https://img.shields.io/badge/Live_App-2A1B35?style=for-the-badge&logo=cloudflarepages&logoColor=white" />
   </a>
   <a href="https://streetwise.streetwise-city.workers.dev/api/health">
-    <img src="https://img.shields.io/badge/API-1D4ED8?style=for-the-badge&logo=cloudflareworkers&logoColor=white" />
+    <img src="https://img.shields.io/badge/API-24172E?style=for-the-badge&logo=cloudflareworkers&logoColor=white" />
   </a>
   <a href="https://github.com/subodhin/streetwise">
-    <img src="https://img.shields.io/badge/Source_Code-1E3A8A?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Source_Code-17111F?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </div>
 
@@ -155,7 +155,7 @@ Published an AI-agent skill covering Retrieval-Augmented Generation engineering 
 <div align="center">
 
 <a href="https://github.com/subodhin">
-  <img src="https://img.shields.io/badge/GitHub-subodhin-1E3A8A?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-subodhin-17111F?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -169,11 +169,11 @@ Published an AI-agent skill covering Retrieval-Augmented Generation engineering 
 AI & Software Engineering · Technical Collaborations · Research & Fellowships · Conferences & Community Initiatives
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=subodhin&label=vs&color=60A5FA&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=subodhin&label=vs&color=493452&style=flat" alt="Profile Views" />
 </p>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:60A5FA&height=85&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08060D,50:1B1028,100:3B1764&height=85&section=footer" width="100%" />
 
 </div>
